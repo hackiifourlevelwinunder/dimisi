@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DIMI SURESHOTE</title>
 
-<!-- Google Fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
 <!-- Meta Pixel Code -->
@@ -28,94 +27,16 @@ src="https://www.facebook.com/tr?id=929851373417599&ev=PageView&noscript=1"/>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
-
-body{
-background:linear-gradient(to bottom,#cfd9df,#e2ebf0);
-display:flex;
-justify-content:center;
-align-items:center;
-height:100vh;
-}
-
-.card{
-background:#fff;
-width:90%;
-max-width:380px;
-border-radius:25px;
-padding:30px 20px;
-text-align:center;
-box-shadow:0 10px 30px rgba(0,0,0,0.1);
-}
-
-.profile{
-width:90px;
-height:90px;
-border-radius:50%;
-margin:auto;
-background:url('https://cdn.phototourl.com/free/2026-04-13-d439bc98-8d11-4e34-ac06-22a14fb903f0.jpg') center/cover;
-border:4px solid #fff;
-box-shadow:0 4px 15px rgba(0,0,0,0.2);
-position:relative;
-}
-
-.check{
-position:absolute;
-bottom:0;
-right:0;
-background:#1da1f2;
-width:22px;
-height:22px;
-border-radius:50%;
-display:flex;
-justify-content:center;
-align-items:center;
-color:#fff;
-font-size:14px;
-border:2px solid #fff;
-}
-
-h1{
-font-size:22px;
-margin-top:15px;
-font-weight:700;
-color:#1f2d3d;
-}
-
-.sub{
-color:#777;
-font-size:14px;
-margin:8px 0 15px;
-}
-
-.desc{
-font-size:14px;
-color:#555;
-margin-bottom:15px;
-}
-
-.link-text{
-color:#1da1f2;
-font-size:13px;
-margin-bottom:20px;
-}
-
-.btn{
-display:block;
-background:#169bd5;
-color:#fff;
-padding:14px;
-border-radius:12px;
-text-decoration:none;
-font-weight:600;
-font-size:16px;
-box-shadow:0 6px 15px rgba(0,0,0,0.15);
-}
-
-.footer{
-margin-top:15px;
-font-size:12px;
-color:#999;
-}
+body{background:linear-gradient(to bottom,#cfd9df,#e2ebf0);display:flex;justify-content:center;align-items:center;height:100vh;}
+.card{background:#fff;width:90%;max-width:380px;border-radius:25px;padding:30px 20px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,0.1);}
+.profile{width:90px;height:90px;border-radius:50%;margin:auto;background:url('https://cdn.phototourl.com/free/2026-04-13-d439bc98-8d11-4e34-ac06-22a14fb903f0.jpg') center/cover;border:4px solid #fff;box-shadow:0 4px 15px rgba(0,0,0,0.2);position:relative;}
+.check{position:absolute;bottom:0;right:0;background:#1da1f2;width:22px;height:22px;border-radius:50%;display:flex;justify-content:center;align-items:center;color:#fff;font-size:14px;border:2px solid #fff;}
+h1{font-size:22px;margin-top:15px;font-weight:700;color:#1f2d3d;}
+.sub{color:#777;font-size:14px;margin:8px 0 15px;}
+.desc{font-size:14px;color:#555;margin-bottom:15px;}
+.link-text{color:#1da1f2;font-size:13px;margin-bottom:20px;}
+.btn{display:block;background:#169bd5;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:600;font-size:16px;box-shadow:0 6px 15px rgba(0,0,0,0.15);}
+.footer{margin-top:15px;font-size:12px;color:#999;}
 </style>
 </head>
 
@@ -138,7 +59,7 @@ Join now for exclusive insights and daily tips.
 Tap button to view in Telegram
 </div>
 
-<a href="https://t.me/+iXo7jPRQjEM4Yjk1" class="btn">
+<a href="https://t.me/+iXo7jPRQjEM4Yjk1" class="btn" id="joinBtn">
 JOIN CHANNEL
 </a>
 
@@ -148,6 +69,13 @@ Privacy • Terms
 </div>
 
 </div>
+
+<script>
+  // Track JOIN CHANNEL button click
+  document.getElementById('joinBtn').addEventListener('click', function() {
+    fbq('track', 'Lead', {button: 'JOIN CHANNEL'});
+  });
+</script>
 
 </body>
 </html>
